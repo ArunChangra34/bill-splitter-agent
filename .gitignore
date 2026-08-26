@@ -1,0 +1,19 @@
+# Environment variables / Secrets
+.env
+*.env
+
+# Python / Cache
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.pytest_cache/
+
+# Archives & Large Demo Exports
+*.zip
+demo.html
+
+# IDE / OS files
+.DS_Store
+.vscode/
+.idea/
